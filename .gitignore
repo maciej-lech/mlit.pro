@@ -1,0 +1,19 @@
+# Hugo generated files
+public/
+resources/_gen/
+assets/jsconfig.json
+
+# Hugo build lock
+.hugo_build.lock
+
+# Temporary files
+*~
+*.swp
+*.swo
+
+# IDE and editor files
+.zed/
+
+# Local development
+.env
+.env.local

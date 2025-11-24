@@ -1,0 +1,30 @@
+theme = "hugo-awesome-identity"
+baseURL = "https://mlit.pro"
+languageCode = "en-us"
+title = "mlit.pro"
+disableKinds = ["taxonomy", "term"]
+
+## Profile Configurations
+[params.profile]
+portrait = "/images/c2d18e8f-e26f-404c-aa55-fdd9b28cedf3.png"
+firstname = "Maciej"
+lastname = "Lech"
+title = "DevOps | DevSecOps | Python | Golang | Tech Lead"
+bio = """DevOps engineer specialising in cloud-native infrastructure, CI/CD automation and scalable, resilient systems.
+
+I streamline delivery by turning manual processes into reliable, repeatable pipelines and improving observability across the stack.
+
+My goal is simple: faster releases, fewer incidents and empowered engineering teams.
+"""
+
+## Contacts Configurations
+[params.contacts]
+email = "contact@mlit.pro"
+github = "maciej-lech"
+gitlab = "maciej-lech"
+linkedin = "maciej-lech"
+
+## Footer Configurations
+[params.footer]
+copyright = "© 2025 MLIT. All rights reserved."
+poweredBy = true
